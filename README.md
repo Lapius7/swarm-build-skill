@@ -29,9 +29,9 @@
 
 ## Example
 
-The PV for [vulns.lapius7.com](https://vulns.lapius7.com), made with this skill (click the image to play the mp4).
+The PV for [vulns.search.lapius7.com](https://vulns.search.lapius7.com), made with this skill (click the image to play the mp4).
 
-[![PV for vulns.lapius7.com](docs/example.gif)](https://vulns.lapius7.com/pv.mp4)
+[![PV for vulns.search.lapius7.com](docs/example.gif)](https://vulns.search.lapius7.com/pv.mp4)
 
 ## Features
 

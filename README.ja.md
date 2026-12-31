@@ -29,9 +29,9 @@
 
 ## 使用例
 
-[vulns.lapius7.com](https://vulns.lapius7.com) の PV を、このスキルで作りました（画像をクリックすると mp4 を再生します）。
+[vulns.search.lapius7.com](https://vulns.search.lapius7.com) の PV を、このスキルで作りました（画像をクリックすると mp4 を再生します）。
 
-[![vulns.lapius7.com の PV](docs/example.gif)](https://vulns.lapius7.com/pv.mp4)
+[![vulns.search.lapius7.com の PV](docs/example.gif)](https://vulns.search.lapius7.com/pv.mp4)
 
 ## 特長
 
